@@ -77,10 +77,15 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="text-lg font-bold text-brand-blue dark:text-white mb-1">Our Headquarters</h4>
-                  <p className="text-slate-600 dark:text-slate-400">
+                  <a
+                    href="https://maps.app.goo.gl/BfsVsB5QxET6r74Q8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-slate-600 dark:text-slate-400 hover:text-brand-green transition-colors inline-block"
+                  >
                     2nd Floor Wing B, FEMA Building, Plot 114 Yakubu Gowon Cres,<br />
                     beside Four Square Church, Asokoro, Abuja 900231, FCT.
-                  </p>
+                  </a>
                 </div>
               </div>
 

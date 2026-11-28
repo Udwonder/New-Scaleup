@@ -35,7 +35,7 @@ export function Projects() {
   ];
 
   return (
-    <section className="py-24 bg-slate-50 dark:bg-slate-950 transition-colors duration-300">
+    <section className="pt-24 pb-12 bg-slate-50 dark:bg-slate-950 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <motion.h2 

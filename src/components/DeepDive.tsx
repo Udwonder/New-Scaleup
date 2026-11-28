@@ -46,7 +46,7 @@ export function DeepDive() {
   ];
 
   return (
-    <section className="py-24 bg-slate-50 dark:bg-slate-950 transition-colors duration-300">
+    <section className="pt-12 pb-24 bg-slate-50 dark:bg-slate-950 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold text-brand-blue dark:text-white mb-4">Scale Your Impact</h1>

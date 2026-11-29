@@ -8,7 +8,7 @@ interface Testimonial {
   author: string;
   role: string;
   image?: string;
-  isLogo?: boolean;
+  imageClassName?: string;
 }
 
 const testimonials: Testimonial[] = [
@@ -21,7 +21,8 @@ const testimonials: Testimonial[] = [
     ],
     author: "Tinuke Atilade (Mum Confession)",
     role: "Project Leap Beneficiary",
-    image: "https://www.mumconfessions.com/assets/tinuke_atilade_founder-D3qB45FU.webp"
+    image: "https://www.mumconfessions.com/assets/tinuke_atilade_founder-D3qB45FU.webp",
+    imageClassName: "object-cover object-top"
   },
   {
     id: 2,
@@ -31,7 +32,7 @@ const testimonials: Testimonial[] = [
     author: "Khenti Essien (Khenti Books)",
     role: "Project Leap Beneficiary",
     image: "https://i.imgur.com/q7x9LEj.png",
-    isLogo: true
+    imageClassName: "object-cover scale-[1.62] translate-y-[3%]"
   },
   {
     id: 3,
@@ -41,7 +42,7 @@ const testimonials: Testimonial[] = [
     author: "Comr. Ochigbo Sunday (HFAI)",
     role: "Project Leap Beneficiary",
     image: "https://i.imgur.com/Rv6dZ9C.png",
-    isLogo: true
+    imageClassName: "object-contain bg-white scale-[1.12]"
   }
 ];
 
@@ -109,15 +110,15 @@ export function Testimonials() {
                 </div>
                 <div className="flex items-center justify-center space-x-4">
                   {current.image ? (
-                    <img 
-                      src={current.image} 
-                      alt={current.author} 
-                      className={`w-12 h-12 rounded-full border-2 border-brand-green ${
-                        current.isLogo ? 'object-contain bg-white p-1' : 'object-cover object-top'
-                      }`}
-                      referrerPolicy="no-referrer"
-                      loading="lazy"
-                    />
+                    <div className="w-12 h-12 rounded-full border-2 border-brand-green overflow-hidden flex-shrink-0">
+                      <img 
+                        src={current.image} 
+                        alt={current.author} 
+                        className={`w-full h-full ${current.imageClassName || 'object-cover'}`}
+                        referrerPolicy="no-referrer"
+                        loading="lazy"
+                      />
+                    </div>
                   ) : (
                     <div className="w-12 h-12 rounded-full bg-[#f2fceb] dark:bg-brand-green/10 border-2 border-brand-green flex items-center justify-center text-brand-green font-bold text-sm">
                       {getInitials(current.author)}

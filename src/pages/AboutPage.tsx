@@ -1,11 +1,9 @@
 import { About } from '../components/About';
-import { Testimonials } from '../components/Testimonials';
 
 export function AboutPage() {
   return (
-    <div className="pt-24 bg-white min-h-screen">
+    <div className="pt-24 bg-white dark:bg-slate-900 min-h-screen transition-colors duration-300">
       <About />
-      <Testimonials />
     </div>
   );
 }

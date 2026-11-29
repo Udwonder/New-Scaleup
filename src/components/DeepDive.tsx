@@ -116,7 +116,7 @@ export function DeepDive() {
                       rel="noopener noreferrer" 
                       className="inline-block bg-brand-green text-brand-blue font-bold px-8 py-4 rounded-full hover:bg-[#6bc239] transition-colors"
                     >
-                      Apply for a free website
+                      Apply for a Free SME Website
                     </a>
                     <Link 
                       to="/projects/leap-portfolio"

@@ -83,8 +83,8 @@ export function Contact() {
                     rel="noopener noreferrer"
                     className="text-slate-600 dark:text-slate-400 hover:text-brand-green transition-colors inline-block"
                   >
-                    2nd Floor Wing B, FEMA Building, Plot 114 Yakubu Gowon Cres,<br />
-                    beside Four Square Church, Asokoro, Abuja 900231, FCT.
+                    2nd Floor Wing B, FEMA Building, Plot 114 Yakubu Gowon Crescent,<br />
+                    beside Four Square Church, Asokoro, Abuja 900231, Federal Capital Territory.
                   </a>
                 </div>
               </div>

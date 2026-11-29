@@ -50,7 +50,7 @@ export function Footer() {
             <a href="https://maps.app.goo.gl/BfsVsB5QxET6r74Q8" target="_blank" rel="noopener noreferrer" className="text-sm mb-4 flex items-start justify-center md:justify-start hover:text-brand-green transition-colors">
               <MapPin size={16} className="mr-2 mt-0.5 flex-shrink-0 text-brand-green" />
               <span>
-                2nd Floor Wing B, FEMA Building, Plot 114 Yakubu Gowon Cres,<br />
+                2nd Floor Wing B, FEMA Building, Plot 114 Yakubu Gowon Crescent,<br />
                 beside Four Square Church, Asokoro, Abuja 900231, Federal Capital Territory.
               </span>
             </a>
